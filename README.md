@@ -189,6 +189,7 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 - [youtube-transcript](https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/youtube-transcript) - Fetch transcripts from YouTube videos and prepare summaries.
 - [swiftui-design-skill](https://github.com/wholiver/swiftui-design-skill) - SwiftUI 前端设计 skill — 反 AI Slop 六条铁律、设计方向顾问、品牌资产协议、五维评审。支持 Claude Code / Cursor / Codex / OpenCode 等全部 AI agent 平台。 *By [@wholiver](https://github.com/wholiver)*
 - [Pixelbin-Media-Generation](https://github.com/anandpareek-hub/pixelbin-claude-skill) - Generate and edit images & videos with 85+ API portfolio and build visually appealing website pages
+- [ywave-drama-pipeline](https://github.com/yuanweizhang94-crypto/ywave-studio-kit/tree/main/skills/ywave-drama-pipeline) - End-to-end AI short-drama & multi-shot video production skill + MCP/CLI toolkit: batch storyboards across Seedance 2.6, HappyWan 45s & Kling 4.5, cost budgeting, and direct CapCut/Jianying & DaVinci Resolve FCPXML timeline export. *By [@yuanweizhang94-crypto](https://github.com/yuanweizhang94-crypto)*
 
 ### Productivity & Organization
 
